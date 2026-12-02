@@ -39,13 +39,6 @@
       value: 50
       weight: 0.5
   offers:
-    - spend: 5000
-      amount:
-        - amount: 90000
-      days: 180
-      expiration: 2026-07-15
-      credits: []
-      details: 70k after $3k + 20k after additional $2k, both within 180 days.
     - spend: 2000
       amount:
         - amount: 50000
@@ -55,6 +48,13 @@
           value: 400
           weight: 1
   historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 90000
+      days: 180
+      expiration: 2026-07-15
+      credits: []
+      details: 70k after $3k + 20k after additional $2k, both within 180 days.
     - spend: 3000
       amount:
         - amount: 90000
@@ -91,7 +91,7 @@
       amount:
         - amount: 90000
       days: 180
-      expiration: 2026-07-15
+      expiration: 2026-11-04
       credits: []
     - spend: 4000
       amount:
@@ -99,6 +99,18 @@
       days: 180
       credits: []
   historicalOffers:
+    - spend: 8000
+      amount:
+        - amount: 100000
+      days: 180
+      expiration: 2026-07-15
+      credits: []
+    - spend: 6000
+      amount:
+        - amount: 90000
+      days: 180
+      expiration: 2026-07-15
+      credits: []
     - spend: 4000
       amount:
         - amount: 90000
@@ -134,6 +146,12 @@
       value: 500
       weight: 0.7
   offers:
+    - spend: 3000
+      amount:
+        - amount: 60000
+      days: 180
+      credits: []
+  historicalOffers:
     - spend: 6000
       amount:
         - amount: 100000
@@ -141,12 +159,6 @@
       expiration: 2026-07-15
       credits: []
       details: 80k after $4k + 20k after additional $2k, both within 180 days.
-    - spend: 3000
-      amount:
-        - amount: 60000
-      days: 180
-      credits: []
-  historicalOffers:
     - spend: 4000
       amount:
         - amount: 100000
@@ -192,7 +204,7 @@
       amount:
         - amount: 100000
       days: 180
-      expiration: 2026-07-15
+      expiration: 2026-11-04
       credits: []
     - spend: 6000
       amount:
@@ -200,6 +212,12 @@
       days: 180
       credits: []
   historicalOffers:
+    - spend: 8000
+      amount:
+        - amount: 100000
+      days: 180
+      expiration: 2026-07-15
+      credits: []
     - spend: 6000
       amount:
         - amount: 100000
@@ -235,6 +253,12 @@
       value: 240
       weight: 0.8
   offers:
+    - spend: 5000
+      amount:
+        - amount: 70000
+      days: 180
+      credits: []
+  historicalOffers:
     - spend: 9000
       amount:
         - amount: 125000
@@ -242,12 +266,6 @@
       expiration: 2026-07-15
       credits: []
       details: 100k after $6k + 25k after additional $3k, both within 180 days.
-    - spend: 5000
-      amount:
-        - amount: 70000
-      days: 180
-      credits: []
-  historicalOffers:
     - spend: 6000
       amount:
         - amount: 125000
@@ -280,11 +298,11 @@
   imageUrl: /images/amex/delta-skymiles-reserve-business.webp
   credits: []
   offers:
-    - spend: 15000
+    - spend: 20000
       amount:
-        - amount: 125000
+        - amount: 200000
       days: 180
-      expiration: 2026-07-15
+      expiration: 2026-11-04
       credits: []
     - spend: 10000
       amount:
@@ -292,6 +310,12 @@
       days: 180
       credits: []
   historicalOffers:
+    - spend: 15000
+      amount:
+        - amount: 125000
+      days: 180
+      expiration: 2026-07-15
+      credits: []
     - spend: 10000
       amount:
         - amount: 125000
@@ -324,12 +348,17 @@
   imageUrl: /images/amex/blue-business-cash.webp
   credits: []
   offers:
-    - spend: 3000
+    - spend: 15000
       amount:
-        - amount: 250
-      days: 90
+        - amount: 500
+      days: 365
       credits: []
   historicalOffers:
+    - spend: 15000
+      amount:
+        - amount: 250
+      days: 365
+      credits: []
     - spend: 3000
       amount:
         - amount: 250
@@ -359,7 +388,7 @@
         - amount: 15000
       days: 90
       credits: []
-      referralUrl: https://americanexpress.com/en-us/referral/bluebusinessplus-credit-card?ref=ANDENa2lzi&XLINK=MYCP
+      referralUrl: https://americanexpress.com/en-us/referral/bluebusinessplus-credit-card?ref=ANDENatbcn&xl=cp15
   historicalOffers:
     - spend: 3000
       amount:
@@ -390,7 +419,6 @@
         - amount: 200
       days: 180
       credits: []
-      details: $250 possible via incognito.
   historicalOffers:
     - spend: 2000
       amount:
@@ -423,7 +451,6 @@
         - amount: 250
       days: 180
       credits: []
-      details: $300 possible via incognito.
   historicalOffers:
     - spend: 3000
       amount:
@@ -476,15 +503,15 @@
   offers:
     - spend: 15000
       amount:
-        - amount: 100000
+        - amount: 200000
       days: 90
       credits: []
-      details: 150-200k possible via incognito.
   historicalOffers:
     - spend: 15000
       amount:
-        - amount: 200000
+        - amount: 100000
       days: 90
+      expiration: 2026-09-21
       credits: []
   discontinued: false
 - cardId: aff8fcfdc6a69cef4936e1e474820516
@@ -566,7 +593,6 @@
         - amount: 200000
       days: 90
       credits: []
-      details: 300k possible via incognito.
   historicalOffers:
     - spend: 30000
       amount:
@@ -676,14 +702,18 @@
       value: 100
       weight: 0.8
   offers:
+    - spend: 8000
+      amount:
+        - amount: 100000
+      days: 180
+      credits: []
+  historicalOffers:
     - spend: 6000
       amount:
         - amount: 60000
       days: 180
+      expiration: 2026-04-01
       credits: []
-      details: Fuzzy language, may be more.
-      url: https://resy.com/amex-offers
-  historicalOffers:
     - spend: 4000
       amount:
         - amount: 90000
@@ -737,6 +767,22 @@
   offers:
     - spend: 2000
       amount:
+        - amount: 70000
+      days: 180
+      credits:
+        - description: 1x Free Night Certificate, ballpark ~30k per.
+          value: 30000
+          weight: 0.7
+          currency: HILTON
+  historicalOffers:
+    - spend: 2000
+      amount:
+        - amount: 80000
+      days: 180
+      expiration: 2026-09-21
+      credits: []
+    - spend: 2000
+      amount:
         - amount: 100000
       days: 180
       expiration: 2026-07-29
@@ -745,22 +791,6 @@
           value: 100
           weight: 1
           currency: USD
-    - spend: 2000
-      amount:
-        - amount: 80000
-      days: 180
-      credits: []
-  historicalOffers:
-    - spend: 2000
-      amount:
-        - amount: 70000
-      days: 180
-      expiration: 2026-04-15
-      credits:
-        - description: 1x FNC, ballpark ~30k per.
-          value: 30000
-          weight: 0.7
-          currency: HYATT
     - spend: 5000
       amount:
         - amount: 100000
@@ -786,16 +816,22 @@
   offers:
     - spend: 6000
       amount:
-        - amount: 175000
+        - amount: 200000
       days: 180
-      expiration: 2026-07-29
       credits: []
+  historicalOffers:
     - spend: 6000
       amount:
         - amount: 150000
       days: 180
+      expiration: 2026-09-21
       credits: []
-  historicalOffers:
+    - spend: 6000
+      amount:
+        - amount: 175000
+      days: 180
+      expiration: 2026-07-29
+      credits: []
     - spend: 6000
       amount:
         - amount: 175000
@@ -826,6 +862,22 @@
       weight: 0.5
       currency: HILTON
   offers:
+    - spend: 8000
+      amount:
+        - amount: 150000
+      days: 180
+      credits:
+        - description: 1x Free Night Certificate, ballpark ~30k per.
+          value: 30000
+          weight: 0.7
+          currency: HILTON
+  historicalOffers:
+    - spend: 6000
+      amount:
+        - amount: 130000
+      days: 180
+      expiration: 2026-09-21
+      credits: []
     - spend: 6000
       amount:
         - amount: 130000
@@ -835,12 +887,6 @@
         - description: First year annual fee waived
           value: 175
           weight: 1
-    - spend: 6000
-      amount:
-        - amount: 130000
-      days: 180
-      credits: []
-  historicalOffers:
     - spend: 8000
       amount:
         - amount: 175000
@@ -871,17 +917,27 @@
       amount:
         - amount: 130000
       days: 180
+      credits:
+        - description: 1x Free Night Certificate, ballpark ~30k per.
+          value: 30000
+          weight: 0.7
+          currency: HILTON
+  historicalOffers:
+    - spend: 3000
+      amount:
+        - amount: 130000
+      days: 180
+      expiration: 2026-09-21
+      credits: []
+    - spend: 3000
+      amount:
+        - amount: 130000
+      days: 180
       expiration: 2026-07-29
       credits:
         - description: First year annual fee waived
           value: 95
           weight: 1
-    - spend: 3000
-      amount:
-        - amount: 130000
-      days: 180
-      credits: []
-  historicalOffers:
     - spend: 3000
       amount:
         - amount: 130000
@@ -919,7 +975,11 @@
       amount:
         - amount: 150000
       days: 180
-      credits: []
+      credits:
+        - description: $250 statement credit
+          value: 250
+          weight: 1
+          currency: USD
       details: 100k @ $6k + extra 50k @ $8k, both within 180 days.
     - spend: 6000
       amount:
@@ -960,6 +1020,15 @@
   imageUrl: /images/amex/marriott-bonvoy-business.webp
   credits: []
   offers:
+    - spend: 8000
+      amount:
+        - amount: 150000
+      days: 180
+      credits:
+        - description: $125 statement credit
+          value: 125
+          weight: 1
+          currency: USD
     - spend: 3000
       amount:
         - amount: 0
@@ -1046,16 +1115,9 @@
       value: 300
       weight: 0.2
   offers:
-    - spend: 8000
+    - spend: 12000
       amount:
-        - amount: 100000
-      days: 180
-      credits: []
-      details: Fuzzy language, may be up to 175k.
-      url: https://resy.com/amex-offers
-    - spend: 8000
-      amount:
-        - amount: 75000
+        - amount: 175000
       days: 180
       credits: []
   historicalOffers:
@@ -1063,6 +1125,19 @@
       amount:
         - amount: 175000
       days: 180
+      expiration: 2026-09-07
+      credits: []
+    - spend: 8000
+      amount:
+        - amount: 100000
+      days: 180
+      expiration: 2026-02-01
+      credits: []
+    - spend: 8000
+      amount:
+        - amount: 175000
+      days: 180
+      expiration: 2026-02-01
       credits: []
   discontinued: false
 - cardId: 7eb93f5f9ab64e1c12b82ec8822c25ef
@@ -1126,12 +1201,18 @@
       value: 300
       weight: 0.2
   offers:
-    - spend: 8000
+    - spend: 12000
       amount:
         - amount: 80000
       days: 180
       credits: []
   historicalOffers:
+    - spend: 8000
+      amount:
+        - amount: 80000
+      days: 180
+      expiration: 2026-12-01
+      credits: []
     - spend: 8000
       amount:
         - amount: 125000
@@ -1200,13 +1281,20 @@
       value: 300
       weight: 0.2
   offers:
-    - spend: 8000
+    - spend: 12000
       amount:
         - amount: 80000
       days: 180
       credits: []
       details: Requires a relationship with Morgan Stanley.
   historicalOffers:
+    - spend: 8000
+      amount:
+        - amount: 80000
+      days: 180
+      expiration: 2026-12-01
+      credits: []
+      details: Requires a relationship with Morgan Stanley.
     - spend: 8000
       amount:
         - amount: 125000
@@ -1228,12 +1316,32 @@
   imageUrl: /images/amex/marriott-bonvoy-bevy.png
   credits: []
   offers:
+    - spend: 5000
+      amount:
+        - amount: 150000
+      days: 180
+      expiration: 2027-01-13
+      credits:
+        - description: $250 statement credit
+          value: 250
+          weight: 1
+          currency: USD
     - spend: 7000
       amount:
         - amount: 85000
       days: 180
       credits: []
   historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 125000
+      days: 180
+      expiration: 2026-11-12
+      credits:
+        - description: $150 statement credit
+          value: 150
+          weight: 1
+          currency: USD
     - spend: 5000
       amount:
         - amount: 175000
@@ -1313,13 +1421,14 @@
   url: https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/amazon-business-card/
   imageUrl: /images/amex/amazon-business.avif
   credits: []
-  offers:
+  offers: []
+  historicalOffers:
     - spend: 0.01
       amount:
         - amount: 100
       days: 90
+      expiration: 2026-08-04
       credits: []
-  historicalOffers:
     - spend: 0.01
       amount:
         - amount: 200
@@ -1370,14 +1479,16 @@
   imageUrl: /images/bankofamerica/air-france-klm.webp
   credits: []
   offers:
+    - spend: 7500
+      amount:
+        - amount: 100000
+      days: 180
+      credits: []
+      details: 70k after $3k/90d + 30k after additional $4.5k, both within 180 days.
+        Also includes 100 XP.
     - spend: 3000
       amount:
         - amount: 70000
-      days: 90
-      credits: []
-    - spend: 2000
-      amount:
-        - amount: 50000
       days: 90
       credits: []
   historicalOffers:
@@ -1658,15 +1769,21 @@
       value: 100
       weight: 0.6
   offers:
+    - spend: 3000
+      amount:
+        - amount: 0
+      days: 90
+      credits: []
+  historicalOffers:
     - spend: 1000
       amount:
         - amount: 65000
       days: 90
+      expiration: 2025-06-04
       credits:
         - description: Companion Flight Voucher
           value: 100
           weight: 0.6
-  historicalOffers:
     - spend: 1000
       amount:
         - amount: 50000
@@ -1685,7 +1802,7 @@
         - amount: 50000
       days: 90
       credits: []
-  discontinued: false
+  discontinued: true
 - cardId: 12a1230229f936ee5f7b2d333e796ab8
   name: Atmos Rewards Ascent
   issuer: BANK_OF_AMERICA
@@ -1702,15 +1819,35 @@
       value: 120
       weight: 0.75
   offers:
-    - spend: 4000
+    - spend: 5000
       amount:
-        - amount: 85000
-      days: 120
+        - amount: 80000
+      days: 90
       credits:
         - description: Companion Flight Voucher
           value: 100
           weight: 0.6
+      details: 60,000 points after $3,000 in purchases, plus 20,000 after $5,000 total
+        within 90 days.
   historicalOffers:
+    - spend: 2500
+      amount:
+        - amount: 70000
+      days: 90
+      expiration: 2026-10-31
+      credits:
+        - description: Companion Flight Voucher
+          value: 100
+          weight: 0.6
+    - spend: 4000
+      amount:
+        - amount: 85000
+      days: 120
+      expiration: 2026-08-24
+      credits:
+        - description: Companion Flight Voucher
+          value: 100
+          weight: 0.6
     - spend: 4000
       amount:
         - amount: 80000
@@ -1752,19 +1889,30 @@
       days: 90
       credits:
         - description: Companion Award
-          value: 2500
+          value: 25000
           weight: 0.75
           currency: ALASKA
+  historicalOffers:
     - spend: 4000
       amount:
         - amount: 80000
       days: 90
+      expiration: 2026-10-31
       credits:
         - description: Companion Award
           value: 2500
           weight: 0.75
           currency: ALASKA
-  historicalOffers:
+    - spend: 6000
+      amount:
+        - amount: 100000
+      days: 90
+      expiration: 2026-06-30
+      credits:
+        - description: Companion Award
+          value: 2500
+          weight: 0.75
+          currency: ALASKA
     - spend: 4000
       amount:
         - amount: 80000
@@ -1792,7 +1940,7 @@
   network: VISA
   currency: ALASKA
   isBusiness: true
-  annualFee: 95
+  annualFee: 195
   isAnnualFeeWaived: false
   universalCashbackPercent: 1
   url: https://www.alaskaair.com/atmosrewards/content/credit-cards
@@ -1802,15 +1950,22 @@
       value: 120
       weight: 0.75
   offers:
-    - spend: 4000
+    - spend: 6000
       amount:
-        - amount: 80000
-      days: 120
+        - amount: 90000
+      days: 90
+      credits: []
+  historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 85000
+      days: 90
+      expiration: 2026-11-23
       credits:
         - description: Companion Flight Voucher
           value: 100
           weight: 0.6
-  historicalOffers:
+      details: Requires a 7-digit FA promotional code.
     - spend: 5000
       amount:
         - amount: 80000
@@ -2187,10 +2342,16 @@
   offers:
     - spend: 3000
       amount:
-        - amount: 60000
+        - amount: 70000
       days: 90
       credits: []
   historicalOffers:
+    - spend: 3000
+      amount:
+        - amount: 60000
+      days: 90
+      expiration: 2026-08-04
+      credits: []
     - spend: 3000
       amount:
         - amount: 80000
@@ -2210,9 +2371,9 @@
   imageUrl: /images/barclays/upromise.png
   credits: []
   offers:
-    - spend: 1000
+    - spend: 500
       amount:
-        - amount: 300
+        - amount: 100
       days: 90
       credits: []
   historicalOffers:
@@ -2220,7 +2381,55 @@
       amount:
         - amount: 300
       days: 90
+      expiration: 2026-08-30
       credits: []
+  discontinued: false
+- cardId: f3c17af0d58040a5253f64cd2752d24d
+  name: Wyndham Rewards Earner Premier
+  issuer: BARCLAYS
+  network: VISA
+  currency: WYNDHAM
+  isBusiness: false
+  annualFee: 395
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 1
+  url: https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-premier-card/
+  imageUrl: /images/barclays/wyndham-rewards-earner-premier.png
+  credits:
+    - description: PreCheck Credit
+      value: 100
+      weight: 0.4
+    - description: 30k anniversary bonus points
+      value: 30000
+      weight: 1
+      currency: WYNDHAM
+    - description: Wyndham hotel credit
+      value: 100
+      weight: 0.75
+    - description: $10/mo meal delivery credit
+      value: 120
+      weight: 0.3
+    - description: Streaming credit
+      value: 100
+      weight: 0.25
+    - description: Wholesale club membership credit
+      value: 65
+      weight: 0.3
+  offers:
+    - spend: 6750
+      amount:
+        - amount: 120000
+      days: 180
+      credits: []
+      details: 90k after $6k/90d + 30k after add'l $750 at Wyndham/180d.
+  historicalOffers:
+    - spend: 6750
+      amount:
+        - amount: 120000
+      days: 180
+      expiration: 2026-11-04
+      credits: []
+      details: 90k after $6k/120d + 30k after add'l $750 at Wyndham/180d.
   discontinued: false
 - cardId: 6496ff471ffd822105f59ea276547110
   name: Wyndham Rewards Earner
@@ -2235,6 +2444,12 @@
   imageUrl: /images/barclays/wyndham-rewards-earner.svg
   credits: []
   offers:
+    - spend: 1500
+      amount:
+        - amount: 75000
+      days: 180
+      credits: []
+      details: 30k after $1k/90d + 45k after add'l $500 at Wyndham/180d.
     - spend: 1000
       amount:
         - amount: 30000
@@ -2265,6 +2480,12 @@
       weight: 1
       currency: WYNDHAM
   offers:
+    - spend: 3500
+      amount:
+        - amount: 100000
+      days: 180
+      credits: []
+      details: 45k after $3k/90d + 55k after add'l $500 at Wyndham/180d.
     - spend: 3000
       amount:
         - amount: 45000
@@ -2283,8 +2504,8 @@
   network: VISA
   currency: WYNDHAM
   isBusiness: false
-  annualFee: 75
-  isAnnualFeeWaived: false
+  annualFee: 95
+  isAnnualFeeWaived: true
   universalCashbackPercent: 1
   url: https://www.wyndhamrewardscreditcard.com/#earnerplus
   imageUrl: /images/barclays/wyndham-rewards-earner-plus.png
@@ -2294,6 +2515,13 @@
       weight: 1
       currency: WYNDHAM
   offers:
+    - spend: 1500
+      amount:
+        - amount: 90000
+      days: 180
+      credits: []
+      details: 45k after $1k/90d + 45k after add'l $500 at Wyndham/180d; first-year
+        annual fee waived.
     - spend: 1000
       amount:
         - amount: 45000
@@ -2304,7 +2532,9 @@
       amount:
         - amount: 100000
       days: 180
+      expiration: 2026-11-12
       credits: []
+      details: 45k after $1k/90d + 55k after add'l $500 at Wyndham/180d.
   discontinued: false
 - cardId: 9cbc127f6a0a485b64a7ddb5ed52d931
   name: Hawaiian Airlines World Elite Business
@@ -2447,7 +2677,7 @@
         - amount: 85000
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/252u/ASVAYOAFR1
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
   historicalOffers:
     - spend: 5000
       amount:
@@ -2478,7 +2708,7 @@
           value: 50000
           weight: 0.7
           currency: MARRIOTT
-      referralUrl: https://www.referyourchasecard.com/252u/ASVAYOAFR1
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
   historicalOffers:
     - spend: 1000
       amount:
@@ -2488,7 +2718,7 @@
       days: 90
       expiration: 2026-03-11
       credits: []
-      referralUrl: https://www.referyourchasecard.com/252u/ASVAYOAFR1
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
   discontinued: false
 - cardId: 6a4a30b866d4d37216b9d586a15ad1cc
   name: Marriott Bonvoy Boundless
@@ -2502,11 +2732,49 @@
   url: https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless
   imageUrl: /images/chase/marriott-bonvoy-boundless.jpeg
   credits: []
-  offers:
+  offers: []
+  historicalOffers:
+    - spend: 3000
+      amount:
+        - amount: 200000
+          currency: MARRIOTT
+      days: 90
+      expiration: 2026-11-11
+      credits:
+        - description: Two $50 airline credits (through 6/30/2027)
+          value: 100
+          weight: 0.9
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
+    - spend: 3000
+      amount:
+        - amount: 150000
+          currency: MARRIOTT
+      days: 90
+      expiration: 2026-11-05
+      credits:
+        - description: Airline Credit (through 6/30/2027)
+          value: 100
+          weight: 0.9
+      details: 3 FNC, <= 50k per
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
+    - spend: 3000
+      amount:
+        - amount: 50000
+      days: 90
+      expiration: 2026-09-06
+      credits:
+        - description: eGiftcard
+          value: 400
+          weight: 1
+        - description: Airline Credit (through 6/30/2027)
+          value: 100
+          weight: 0.9
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
     - spend: 3000
       amount:
         - amount: 125000
       days: 90
+      expiration: 2026-08-01
       credits:
         - description: 1x FNC, <= 50k
           value: 50000
@@ -2515,8 +2783,7 @@
         - description: Airline Credit (through 6/30/2027)
           value: 100
           weight: 0.9
-      referralUrl: https://www.referyourchasecard.com/252u/ASVAYOAFR1
-  historicalOffers:
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
     - spend: 4000
       amount:
         - amount: 200000
@@ -2526,7 +2793,7 @@
       expiration: 2026-06-07
       credits: []
       details: 3 FNC after $3k/90d + 1 FNC after $4k/120d, <= 50k per
-      referralUrl: https://www.referyourchasecard.com/252u/ASVAYOAFR1
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
     - spend: 3000
       amount:
         - amount: 250000
@@ -2534,7 +2801,7 @@
       days: 90
       credits: []
       details: 5x FNC, <= 50k per
-      referralUrl: https://www.referyourchasecard.com/252u/ASVAYOAFR1
+      referralUrl: https://www.referyourchasecard.com/252x/7X26JH6QGV
   discontinued: false
 - cardId: 682a4f0c425d15b5ca34214378cfc3de
   name: Southwest Performance Business
@@ -2564,7 +2831,7 @@
         - amount: 80000
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/226y/1EI0FYIHYB
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
   historicalOffers:
     - spend: 5000
       amount:
@@ -2601,16 +2868,37 @@
       amount:
         - amount: 80000
       days: 90
-      expiration: 2026-07-01
+      expiration: 2026-12-02
       credits: []
-      referralUrl: https://www.referyourchasecard.com/226y/1EI0FYIHYB
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+    - spend: 1000
+      amount:
+        - amount: 60000
+      days: 90
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+  historicalOffers:
+    - spend: 1000
+      amount:
+        - amount: 50000
+      days: 90
+      expiration: 2026-11-01
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
     - spend: 4000
       amount:
         - amount: 20000
       days: 90
+      expiration: 2026-07-25
       credits: []
-      referralUrl: https://www.referyourchasecard.com/226y/1EI0FYIHYB
-  historicalOffers:
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+    - spend: 1000
+      amount:
+        - amount: 80000
+      days: 90
+      expiration: 2026-07-02
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
     - spend: 4000
       amount:
         - amount: 100000
@@ -2642,16 +2930,44 @@
       amount:
         - amount: 85000
       days: 90
-      expiration: 2026-07-01
+      expiration: 2026-12-02
       credits: []
-      referralUrl: https://www.referyourchasecard.com/226y/1EI0FYIHYB
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+    - spend: 1500
+      amount:
+        - amount: 55000
+      days: 90
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+  historicalOffers:
+    - spend: 1500
+      amount:
+        - amount: 55000
+      days: 90
+      expiration: 2026-11-01
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+    - spend: 2000
+      amount:
+        - amount: 50000
+      days: 90
+      expiration: 2026-08-24
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
     - spend: 4000
       amount:
         - amount: 30000
       days: 90
+      expiration: 2026-07-25
       credits: []
-      referralUrl: https://www.referyourchasecard.com/226y/1EI0FYIHYB
-  historicalOffers:
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+    - spend: 2000
+      amount:
+        - amount: 85000
+      days: 90
+      expiration: 2026-07-02
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
     - spend: 4000
       amount:
         - amount: 100000
@@ -2684,7 +3000,7 @@
         - amount: 60000
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/226y/1EI0FYIHYB
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
   historicalOffers:
     - spend: 3000
       amount:
@@ -2721,16 +3037,37 @@
       amount:
         - amount: 90000
       days: 90
-      expiration: 2026-07-01
+      expiration: 2026-12-02
       credits: []
-      referralUrl: https://www.referyourchasecard.com/226y/1EI0FYIHYB
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+    - spend: 2000
+      amount:
+        - amount: 60000
+      days: 90
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+  historicalOffers:
+    - spend: 2000
+      amount:
+        - amount: 60000
+      days: 90
+      expiration: 2026-11-01
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
     - spend: 3000
       amount:
         - amount: 40000
       days: 90
+      expiration: 2026-07-25
       credits: []
-      referralUrl: https://www.referyourchasecard.com/226y/1EI0FYIHYB
-  historicalOffers:
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
+    - spend: 3000
+      amount:
+        - amount: 90000
+      days: 90
+      expiration: 2026-07-02
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/226j/K4WKAUC2ML
     - spend: 4000
       amount:
         - amount: 100000
@@ -2774,11 +3111,18 @@
   offers:
     - spend: 5000
       amount:
-        - amount: 100000
+        - amount: 110000
       days: 90
       credits: []
+      details: 100k + 3k PQP after $5k/90d + 10k for adding authorized user.
       referralUrl: https://www.referyourchasecard.com/215s/OPTN75PXFL
   historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 100000
+      days: 90
+      expiration: 2026-06-15
+      credits: []
     - spend: 5000
       amount:
         - amount: 125000
@@ -2825,6 +3169,7 @@
         - amount: 90000
       days: 90
       credits: []
+      details: 80k after $5k/90d + 10k for adding authorized user.
       referralUrl: https://www.referyourchasecard.com/215s/OPTN75PXFL
   historicalOffers:
     - spend: 5000
@@ -2882,11 +3227,18 @@
   offers:
     - spend: 5000
       amount:
-        - amount: 100000
+        - amount: 110000
       days: 90
       credits: []
+      details: 100k + 2k PQP after $5k/90d + 10k for adding authorized user.
       referralUrl: https://www.referyourchasecard.com/215s/OPTN75PXFL
   historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 100000
+      days: 90
+      expiration: 2026-06-15
+      credits: []
     - spend: 5000
       amount:
         - amount: 125000
@@ -2941,11 +3293,50 @@
   offers:
     - spend: 3000
       amount:
-        - amount: 85000
+        - amount: 25000
+      days: 90
+      credits:
+        - description: Statement Credit
+          value: 500
+          weight: 1
+      details: $500 statement credit after first purchase + 25k after $3k/90d; an
+        additional 10k is available for adding an authorized user within 90
+        days.
+      url: https://secure.chase.com/web/oao/application/card?sourceCode=J4G6
+    - spend: 3000
+      amount:
+        - amount: 75000
       days: 90
       credits: []
+      details: 75k after $3k/90d + 10k for adding an authorized user. An additional 5k
+        may be available with a United agent promotional code.
       referralUrl: https://www.referyourchasecard.com/215s/OPTN75PXFL
   historicalOffers:
+    - spend: 3000
+      amount:
+        - amount: 35000
+      days: 90
+      expiration: 2026-08-30
+      credits:
+        - description: Statement Credit
+          value: 500
+          weight: 1
+      details: $500 statement credit after first purchase + 25k after $3k/90d + 10k
+        for adding authorized user.
+      referralUrl: https://www.referyourchasecard.com/215s/OPTN75PXFL
+    - spend: 3000
+      amount:
+        - amount: 60000
+      days: 90
+      expiration: 2026-08-05
+      credits: []
+      details: 50k after $3k/90d + 10k for adding authorized user.
+    - spend: 3000
+      amount:
+        - amount: 85000
+      days: 90
+      expiration: 2026-06-15
+      credits: []
     - spend: 3000
       amount:
         - amount: 70000
@@ -3022,11 +3413,18 @@
   offers:
     - spend: 4000
       amount:
-        - amount: 80000
+        - amount: 70000
       days: 90
       credits: []
+      details: 60k + 500 PQP after $4k/90d + 10k for adding authorized user.
       referralUrl: https://www.referyourchasecard.com/215s/OPTN75PXFL
   historicalOffers:
+    - spend: 4000
+      amount:
+        - amount: 80000
+      days: 90
+      expiration: 2026-06-15
+      credits: []
     - spend: 4000
       amount:
         - amount: 100000
@@ -3059,13 +3457,19 @@
   imageUrl: /images/chase/ink-business-cash.png
   credits: []
   offers:
+    - spend: 8000
+      amount:
+        - amount: 100000
+      days: 120
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
+  historicalOffers:
     - spend: 6000
       amount:
         - amount: 75000
       days: 180
+      expiration: 2026-06-14
       credits: []
-      referralUrl: https://www.referyourchasecard.com/21f/IJOK5J9BKQ
-  historicalOffers:
     - spend: 6000
       amount:
         - amount: 90000
@@ -3088,16 +3492,22 @@
     - spend: 8000
       amount:
         - amount: 100000
-      days: 90
+      days: 120
       credits: []
-      referralUrl: https://www.referyourchasecard.com/21f/IJOK5J9BKQ
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
+  historicalOffers:
+    - spend: 8000
+      amount:
+        - amount: 100000
+      days: 90
+      expiration: 2026-09-07
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
     - spend: 8000
       amount:
         - amount: 90000
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/21f/IJOK5J9BKQ
-  historicalOffers:
     - spend: 8000
       amount:
         - amount: 120000
@@ -3117,13 +3527,19 @@
   imageUrl: /images/chase/ink-business-unlimited.png
   credits: []
   offers:
+    - spend: 8000
+      amount:
+        - amount: 100000
+      days: 120
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
+  historicalOffers:
     - spend: 6000
       amount:
         - amount: 75000
       days: 180
+      expiration: 2026-06-14
       credits: []
-      referralUrl: https://www.referyourchasecard.com/21f/IJOK5J9BKQ
-  historicalOffers:
     - spend: 6000
       amount:
         - amount: 90000
@@ -3151,7 +3567,7 @@
           currency: USD
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/21f/IJOK5J9BKQ
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
   historicalOffers:
     - spend: 10000
       amount:
@@ -3160,32 +3576,75 @@
       days: 90
       credits: []
   discontinued: false
+- cardId: 443baea68b12e42d2b1d5292f4a3b918
+  name: IHG One Rewards Premier Select
+  issuer: CHASE
+  network: MASTERCARD
+  currency: IHG
+  isBusiness: false
+  annualFee: 350
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 3
+  url: https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select
+  imageUrl: https://www.uscreditcardguide.com/wp-content/uploads/ihg-premier-select-business.png
+  credits: []
+  offers:
+    - spend: 4000
+      amount:
+        - amount: 150000
+      days: 90
+      credits: []
+  historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 200000
+      days: 90
+      expiration: 2026-11-18
+      credits: []
+      details: Guaranteed base offer; separate 10k points are available after adding
+        an authorized user within 3 months.
+  discontinued: false
 - cardId: 40192e08e31f059d91a108ff09ec5dd5
   name: IHG Premier
   issuer: CHASE
   network: MASTERCARD
   currency: IHG
   isBusiness: false
-  annualFee: 99
+  annualFee: 150
   isAnnualFeeWaived: false
   universalCashbackPercent: 1
   url: https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier
   imageUrl: /images/chase/ihg-rewards-premier.jpg
   credits: []
   offers:
+    - spend: 3000
+      amount:
+        - amount: 140000
+      days: 90
+      credits: []
+  historicalOffers:
+    - spend: 3000
+      amount:
+        - amount: 180000
+      days: 90
+      expiration: 2026-11-18
+      credits: []
+      details: 180k after $3k/90d; additional 10k available after adding an authorized
+        user within 3 months.
     - spend: 6000
       amount:
         - amount: 185000
       days: 180
+      expiration: 2026-09-30
       credits: []
       details: 150k @ $3k/90d, +35k @ $6k total/180d.
     - spend: 3000
       amount:
         - amount: 150000
       days: 90
+      expiration: 2026-09-30
       credits: []
       details: 150k @ $3k/90d, +35k @ $6k total/180d.
-  historicalOffers:
     - spend: 3000
       amount:
         - amount: 140000
@@ -3220,26 +3679,40 @@
   network: MASTERCARD
   currency: IHG
   isBusiness: true
-  annualFee: 99
+  annualFee: 200
   isAnnualFeeWaived: false
   universalCashbackPercent: 1
   url: https://creditcards.chase.com/business-credit-cards/IHG/business-premier
   imageUrl: /images/chase/ihg-rewards-premier-business.png
   credits: []
   offers:
+    - spend: 4000
+      amount:
+        - amount: 150000
+      days: 90
+      credits: []
+  historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 190000
+      days: 90
+      expiration: 2026-11-18
+      credits: []
+      details: 190k after $5k/90d.
     - spend: 9000
       amount:
         - amount: 200000
       days: 90
+      expiration: 2026-09-30
       credits: []
       details: 140k @ $4k, +60k @ $9k.
     - spend: 4000
       amount:
         - amount: 140000
       days: 90
+      expiration: 2026-09-30
       credits: []
       details: 140k @ $4k, +60k @ $9k.
-  historicalOffers:
     - spend: 3000
       amount:
         - amount: 175000
@@ -3259,19 +3732,33 @@
   imageUrl: /images/chase/ihg-rewards-traveler.jpeg
   credits: []
   offers:
+    - spend: 2000
+      amount:
+        - amount: 80000
+      days: 90
+      credits: []
+  historicalOffers:
+    - spend: 2000
+      amount:
+        - amount: 125000
+      days: 90
+      expiration: 2026-11-18
+      credits: []
+      details: 125k after $2k/90d.
     - spend: 4000
       amount:
         - amount: 125000
       days: 180
+      expiration: 2026-09-30
       credits: []
       details: 90k @ $2k/90d, +35k @ $4k total/180d.
     - spend: 2000
       amount:
         - amount: 90000
       days: 90
+      expiration: 2026-09-30
       credits: []
       details: 90k @ $2k/90d, +35k @ $4k total/180d.
-  historicalOffers:
     - spend: 2000
       amount:
         - amount: 80000
@@ -3312,8 +3799,21 @@
         - amount: 75000
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/19w/F0DZZK1XD0
+      referralUrl: https://www.referyourchasecard.com/19y/EKRQ5CG4B4
   historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 100000
+      days: 90
+      expiration: 2026-08-06
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/19y/EKRQ5CG4B4
+    - spend: 5000
+      amount:
+        - amount: 75000
+      days: 90
+      expiration: 2026-06-15
+      credits: []
     - spend: 5000
       amount:
         - amount: 100000
@@ -3357,18 +3857,25 @@
   offers:
     - spend: 6000
       amount:
-        - amount: 150000
+        - amount: 100000
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/19w/F0DZZK1XD0
+      referralUrl: https://www.referyourchasecard.com/19y/EKRQ5CG4B4
   historicalOffers:
+    - spend: 6000
+      amount:
+        - amount: 150000
+      days: 90
+      expiration: 2026-06-15
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/19y/EKRQ5CG4B4
     - spend: 5000
       amount:
         - amount: 125000
       days: 90
       expiration: 2026-05-03
       credits: []
-      referralUrl: https://www.referyourchasecard.com/19w/F0DZZK1XD0
+      referralUrl: https://www.referyourchasecard.com/19y/EKRQ5CG4B4
     - spend: 5000
       amount:
         - amount: 100000
@@ -3377,7 +3884,7 @@
         - description: Chase Travel Credit
           value: 500
           weight: 0.9
-      referralUrl: https://www.referyourchasecard.com/19w/F0DZZK1XD0
+      referralUrl: https://www.referyourchasecard.com/19y/EKRQ5CG4B4
   discontinued: false
 - cardId: 5d8c589d1e7c1294d04fa6e4a2685624
   name: Sapphire Reserve Business
@@ -3425,26 +3932,33 @@
       value: 100
       weight: 0.5
   offers:
+    - spend: 30000
+      amount:
+        - amount: 200000
+      days: 180
+      credits: []
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
+  historicalOffers:
     - spend: 20000
       amount:
         - amount: 150000
       days: 90
+      expiration: 2026-06-15
       credits: []
-      referralUrl: https://www.referyourchasecard.com/21f/IJOK5J9BKQ
-  historicalOffers:
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
     - spend: 30000
       amount:
         - amount: 150000
       days: 180
       expiration: 2026-03-21
       credits: []
-      referralUrl: https://www.referyourchasecard.com/21f/IJOK5J9BKQ
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
     - spend: 30000
       amount:
         - amount: 200000
       days: 180
       credits: []
-      referralUrl: https://www.referyourchasecard.com/21f/IJOK5J9BKQ
+      referralUrl: https://www.referyourchasecard.com/21h/9OUQEQMI9D
   discontinued: false
 - cardId: dcafcac45d86331a7f6b9cfdb980b81e
   name: Aer Lingus Signature
@@ -3478,19 +3992,60 @@
   network: MASTERCARD
   currency: AEROPLAN
   isBusiness: false
-  annualFee: 95
+  annualFee: 195
   isAnnualFeeWaived: false
   universalCashbackPercent: 1
   url: https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan
   imageUrl: /images/chase/aeroplan.jpg
-  credits: []
+  credits:
+    - description: Air Canada Credit
+      value: 100
+      weight: 0.75
+    - description: PreCheck Credit
+      value: 100
+      weight: 0.4
   offers:
+    - spend: 3000
+      amount:
+        - amount: 60000
+      days: 90
+      credits: []
+      details: 60k after $3k/90d; up to 20k additional points are variable and excluded.
+  historicalOffers:
+    - spend: 20000
+      amount:
+        - amount: 115000
+      days: 365
+      expiration: 2026-11-15
+      credits: []
+      details: 75k @ $4k/90d, +40k @ $20k total/12mo.
+    - spend: 4000
+      amount:
+        - amount: 75000
+      days: 90
+      expiration: 2026-11-15
+      credits: []
+      details: 75k @ $4k/90d, +40k @ $20k total/12mo.
+    - spend: 20000
+      amount:
+        - amount: 100000
+      days: 365
+      expiration: 2026-09-03
+      credits: []
+      details: 75k @ $4k/90d, +25k @ $20k total/12mo.
+    - spend: 4000
+      amount:
+        - amount: 75000
+      days: 90
+      expiration: 2026-09-03
+      credits: []
+      details: 75k @ $4k/90d, +25k @ $20k total/12mo.
     - spend: 4000
       amount:
         - amount: 85000
       days: 90
+      expiration: 2026-08-04
       credits: []
-  historicalOffers:
     - spend: 4000
       amount:
         - amount: 60000
@@ -3523,6 +4078,18 @@
       days: 90
       credits: []
   historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 75000
+      days: 90
+      expiration: 2026-09-21
+      credits: []
+    - spend: 5000
+      amount:
+        - amount: 90000
+      days: 90
+      expiration: 2026-05-27
+      credits: []
     - spend: 5000
       amount:
         - amount: 75000
@@ -3601,16 +4168,46 @@
   offers:
     - spend: 500
       amount:
+        - amount: 25000
+      days: 90
+      credits: []
+    - spend: 500
+      amount:
         - amount: 20000
       days: 90
       credits: []
-      url: https://www.referyourchasecard.com/18a/A85BX0FG21
+      url: https://www.referyourchasecard.com/18n/A85BX0FG21
   historicalOffers:
     - spend: 500
       amount:
         - amount: 20000
       days: 90
       credits: []
+  discontinued: false
+- cardId: e3bd814087bf696d651ddab50ddcaaa7
+  name: Freedom Rise
+  issuer: CHASE
+  network: VISA
+  currency: CHASE
+  details: Credit-builder card. Also has a non-guaranteed limited-time 3% dining
+    cash back (vs. standard 1.5%) on up to $6k spend in first 6mo, worth up to
+    ~$90 extra — not captured in the structured offer amount.
+  isBusiness: false
+  annualFee: 0
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 1.5
+  url: https://creditcards.chase.com/cash-back-credit-cards/freedom/rise
+  imageUrl: /images/chase/freedom-rise.png
+  credits: []
+  offers:
+    - spend: 0.01
+      amount:
+        - amount: 25
+      days: 90
+      credits: []
+      details: $25 statement credit for enrolling in automatic payments within first
+        3mo; must stay enrolled 90+ days.
+  historicalOffers: []
   discontinued: false
 - cardId: 3a9ea798ce73485fc8456280fd4b1816
   name: Freedom Unlimited
@@ -3630,13 +4227,13 @@
         - amount: 25000
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/18a/A85BX0FG21
+      referralUrl: https://www.referyourchasecard.com/18n/A85BX0FG21
     - spend: 500
       amount:
         - amount: 20000
       days: 90
       credits: []
-      referralUrl: https://www.referyourchasecard.com/18a/A85BX0FG21
+      referralUrl: https://www.referyourchasecard.com/18n/A85BX0FG21
   historicalOffers:
     - spend: 500
       amount:
@@ -3665,10 +4262,16 @@
   offers:
     - spend: 5000
       amount:
-        - amount: 75000
+        - amount: 90000
       days: 90
       credits: []
   historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 75000
+      days: 90
+      expiration: 2026-09-21
+      credits: []
     - spend: 7500
       amount:
         - amount: 100000
@@ -3689,12 +4292,29 @@
   imageUrl: /images/chase/world-of-hyatt.png
   credits: []
   offers:
+    - spend: 5000
+      amount:
+        - amount: 0
+      days: 90
+      credits:
+        - description: 4x FNC, <= 30k per, Category 1-4
+          value: 120000
+          weight: 0.7
+          currency: HYATT
+  historicalOffers:
+    - spend: 5000
+      amount:
+        - amount: 45000
+      days: 90
+      expiration: 2026-11-08
+      credits: []
+      details: Additional up to 30k via 2x points on up to $15k spend in first 6mo
+        (not guaranteed).
     - spend: 3000
       amount:
         - amount: 30000
       days: 90
       credits: []
-  historicalOffers:
     - spend: 3000
       amount:
         - amount: 0
@@ -3728,12 +4348,18 @@
   imageUrl: /images/chase/world-of-hyatt.png
   credits: []
   offers:
+    - spend: 7000
+      amount:
+        - amount: 70000
+      days: 90
+      credits: []
+  historicalOffers:
     - spend: 5000
       amount:
         - amount: 60000
       days: 90
+      expiration: 2026-07-25
       credits: []
-  historicalOffers:
     - spend: 10000
       amount:
         - amount: 80000
@@ -3774,10 +4400,25 @@
   offers:
     - spend: 0.01
       amount:
+        - amount: 200
+      days: 90
+      expiration: 2027-01-07
+      credits: []
+      details: Amazon gift card upon approval for eligible Prime members; no spend
+        requirement.
+    - spend: 0.01
+      amount:
         - amount: 150
       days: 365
       credits: []
   historicalOffers:
+    - spend: 0.01
+      amount:
+        - amount: 200
+      days: 90
+      expiration: 2026-07-09
+      credits: []
+      details: No spend requirement — instant bonus upon approval.
     - spend: 0.01
       amount:
         - amount: 250
@@ -3832,14 +4473,15 @@
   offers:
     - spend: 500
       amount:
-        - amount: 200
+        - amount: 250
       days: 90
       credits: []
   historicalOffers:
     - spend: 500
       amount:
-        - amount: 250
+        - amount: 200
       days: 90
+      expiration: 2026-06-12
       credits: []
   discontinued: false
 - cardId: d4955a21df61a45ad86c3d60c58b91fc
@@ -3942,18 +4584,19 @@
       value: 50
       weight: 0.3
   offers:
+    - spend: 10000
+      amount:
+        - amount: 100000
+      days: 90
+      credits: []
+  historicalOffers:
     - spend: 30000
       amount:
         - amount: 150000
       days: 180
+      expiration: 2026-06-08
       credits: []
       details: 75k after $7,500 in 3 months, +75k after $30k in 6 months.
-    - spend: 7500
-      amount:
-        - amount: 75000
-      days: 90
-      credits: []
-  historicalOffers:
     - spend: 4500
       amount:
         - amount: 50000
@@ -3984,9 +4627,10 @@
       amount:
         - amount: 75000
       days: 90
+      expiration: 2026-12-07
       credits:
         - description: Travel Portal Credit
-          value: 250
+          value: 300
           weight: 0.9
           currency: USD
   historicalOffers:
@@ -3994,7 +4638,12 @@
       amount:
         - amount: 75000
       days: 90
-      credits: []
+      expiration: 2026-09-21
+      credits:
+        - description: Travel Portal Credit
+          value: 250
+          weight: 0.9
+          currency: USD
   discontinued: false
 - cardId: 9aa036266b8cc7e7512a630efdecae0b
   name: Venture X
@@ -4079,12 +4728,18 @@
   imageUrl: /images/capitalone/venture-one.webp
   credits: []
   offers:
+    - spend: 1000
+      amount:
+        - amount: 40000
+      days: 90
+      credits: []
+  historicalOffers:
     - spend: 500
       amount:
         - amount: 20000
       days: 90
+      expiration: 2026-11-24
       credits: []
-  historicalOffers:
     - spend: 1000
       amount:
         - amount: 40000
@@ -4097,23 +4752,30 @@
   network: MASTERCARD
   currency: AMERICAN
   isBusiness: false
-  annualFee: 595
+  annualFee: 695
   isAnnualFeeWaived: false
   universalCashbackPercent: 1
   url: https://creditcards.aa.com/citi-executive-card-american-airlines-direct/
   imageUrl: /images/citi/aadvantage-executive.webp
   credits: []
   offers:
-    - spend: 10000
+    - spend: 8000
       amount:
-        - amount: 100000
+        - amount: 80000
       days: 90
       credits: []
   historicalOffers:
+    - spend: 15000
+      amount:
+        - amount: 125000
+      days: 150
+      expiration: 2026-11-11
+      credits: []
     - spend: 10000
       amount:
         - amount: 100000
       days: 90
+      expiration: 2026-08-24
       credits: []
     - spend: 7000
       amount:
@@ -4204,16 +4866,17 @@
       value: 100
       weight: 0.25
   offers:
-    - spend: 5000
+    - spend: 4000
       amount:
-        - amount: 90000
-      days: 120
+        - amount: 60000
+      days: 90
       credits: []
   historicalOffers:
     - spend: 5000
       amount:
         - amount: 90000
       days: 120
+      expiration: 2026-07-16
       credits: []
   discontinued: false
 - cardId: f6ff3383cc6c52a81eb4715eb8d5de03
@@ -4232,10 +4895,10 @@
       value: 50
       weight: 0.5
   offers:
-    - spend: 4000
+    - spend: 5000
       amount:
         - amount: 75000
-      days: 120
+      days: 150
       credits: []
     - spend: 4000
       amount:
@@ -4243,6 +4906,12 @@
       days: 120
       credits: []
   historicalOffers:
+    - spend: 4000
+      amount:
+        - amount: 75000
+      days: 120
+      expiration: 2026-10-31
+      credits: []
     - spend: 4000
       amount:
         - amount: 65000
@@ -4293,23 +4962,18 @@
   imageUrl: /images/citi/custom-cash.png
   credits: []
   offers:
-    - spend: 1500
+    - spend: 3000
       amount:
-        - amount: 200
-      days: 180
+        - amount: 0
+      days: 90
       credits: []
   historicalOffers:
-    - spend: 1500
+    - spend: 3000
       amount:
-        - amount: 200
-      days: 180
+        - amount: 0
+      days: 90
       credits: []
-    - spend: 750
-      amount:
-        - amount: 300
-      days: 180
-      credits: []
-  discontinued: false
+  discontinued: true
 - cardId: 19c94f90056968ebde2882f7bb0f1010
   name: Strata Elite
   issuer: CITI
@@ -4444,6 +5108,24 @@
       days: 90
       credits: []
   discontinued: false
+- cardId: 5fe8bf9df0f88d3dd13772292303f73e
+  name: Costco Anywhere Visa
+  issuer: CITI
+  network: VISA
+  currency: USD
+  details: Requires an active Costco membership. 5% back on Costco gas/EV
+    charging, 4% other gas/EV (both up to $7k/yr combined, then 1%), 3%
+    restaurants and eligible travel, 2% Costco/costco.com.
+  isBusiness: false
+  annualFee: 0
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 1
+  url: https://www.costco.com/anywhere-visa-signature-card.html
+  imageUrl: /images/citi/costco-anywhere-visa.png
+  credits: []
+  offers: []
+  historicalOffers: []
+  discontinued: false
 - cardId: eb573cdc20d07fc2d60e8528f73cafb0
   name: AAA Daily Advantage
   issuer: COMENITY
@@ -4511,14 +5193,36 @@
   imageUrl: /images/discover/it.webp
   credits: []
   offers:
+    - spend: 500
+      amount:
+        - amount: 300
+      days: 90
+      credits: []
+      details: Includes the $100 referral bonus after any payment within 8 weeks; card
+        also doubles all cash back earned in the first year.
+      referralUrl: https://refer.discover.com/aacitelli3!a9f01e6210!a
+    - spend: 500
+      amount:
+        - amount: 200
+      days: 90
+      credits: []
+      details: Direct offer. Card also doubles all cash back earned in the first year.
+  historicalOffers:
+    - spend: 500
+      amount:
+        - amount: 200
+      days: 90
+      expiration: 2026-08-14
+      credits: []
+      details: Direct welcome offer, no referral required. Card also doubles all cash
+        back earned in the first year.
+      referralUrl: https://refer.discover.com/aacitelli3!a9f01e6210!a
     - spend: 0.01
       amount:
         - amount: 100
       days: 90
       credits: []
       details: Referral only. You get $100, referrer gets $100.
-      referralUrl: https://refer.discover.com/aacitelli3!a9f01e6210!a
-  historicalOffers:
     - spend: 0.01
       amount:
         - amount: 100
@@ -4749,17 +5453,25 @@
   imageUrl: /images/fnbo/amtrak-guest-rewards-preferred.jpg
   credits: []
   offers:
+    - spend: 1500
+      amount:
+        - amount: 30000
+      days: 90
+      credits: []
+      details: 25k after $1.5k spend + 5k for adding an authorized user.
+  historicalOffers:
     - spend: 2000
       amount:
         - amount: 40000
       days: 90
+      expiration: 2026-08-24
       credits: []
     - spend: 2000
       amount:
         - amount: 20000
       days: 90
+      expiration: 2026-08-24
       credits: []
-  historicalOffers:
     - spend: 2000
       amount:
         - amount: 40000
@@ -4888,8 +5600,16 @@
       amount:
         - amount: 50000
       days: 90
-      credits: []
+      credits:
+        - description: Statement Credit
+          value: 50
+          weight: 1
   historicalOffers:
+    - spend: 3000
+      amount:
+        - amount: 50000
+      days: 90
+      credits: []
     - spend: 1500
       amount:
         - amount: 50000
@@ -4915,6 +5635,50 @@
         - amount: 600
       days: 90
       credits: []
+  discontinued: false
+- cardId: 55ca66661e1048237628036f649733d7
+  name: Cash Rewards Visa
+  issuer: PNC
+  network: VISA
+  currency: USD
+  details: 4% gas, 3% dining, 2% groceries (first $8k/yr combined bonus
+    categories, then 1%).
+  isBusiness: false
+  annualFee: 0
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 1
+  url: https://www.pnc.com/en/personal-banking/banking/credit-cards/pnc-cash-rewards-visa-credit-card.html
+  imageUrl: /images/pnc/cash-rewards.jpg
+  credits: []
+  offers:
+    - spend: 1000
+      amount:
+        - amount: 200
+      days: 90
+      credits: []
+      details: $200 after $1,000 spend within first 3 billing cycles.
+  historicalOffers: []
+  discontinued: false
+- cardId: f1247861d82b571b4fca9a6da12a8ca2
+  name: Synchrony 2% Cashback Mastercard
+  issuer: SYNCHRONY
+  network: MASTERCARD
+  currency: USD
+  isBusiness: false
+  annualFee: 0
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 2
+  url: https://www.synchrony.com/
+  imageUrl: /images/synchrony/synchrony-2-percent-mastercard.png
+  credits: []
+  offers:
+    - spend: 1000
+      amount:
+        - amount: 100
+          currency: USD
+      days: 60
+      credits: []
+  historicalOffers: []
   discontinued: false
 - cardId: 0d2caa1705cde187692a28873930c605
   name: Cathay Pacific
@@ -4956,6 +5720,12 @@
   offers:
     - spend: 4000
       amount:
+        - amount: 75000
+      days: 90
+      expiration: 2026-12-07
+      credits: []
+    - spend: 4000
+      amount:
         - amount: 60000
       days: 90
       credits:
@@ -4964,6 +5734,23 @@
           weight: 1
           currency: USD
   historicalOffers:
+    - spend: 6000
+      amount:
+        - amount: 80000
+      days: 180
+      expiration: 2026-08-11
+      credits: []
+      details: 60k @ $4k within 90 days + extra 20k @ $6k total within 180 days.
+    - spend: 4000
+      amount:
+        - amount: 60000
+      days: 90
+      expiration: 2026-08-11
+      credits:
+        - description: $200 statement credit
+          value: 200
+          weight: 1
+          currency: USD
     - spend: 4000
       amount:
         - amount: 75000
@@ -4997,24 +5784,20 @@
   offers:
     - spend: 0.01
       amount:
-        - amount: 50
+        - amount: 150
           currency: USD
       days: 90
+      expiration: 2027-01-13
       credits: []
-      details: $50 statement credit after any purchase within 90 days.
-    - spend: 1500
-      amount:
-        - amount: 100
-          currency: USD
-      days: 90
-      credits: []
-      details: Additional $100 statement credit after spending $1,500 within 90 days.
+      details: $150 statement credit after any purchase within 90 days. Eligible
+        Verizon wireless or Fios account required.
   historicalOffers:
     - spend: 0.01
       amount:
         - amount: 50
           currency: USD
       days: 90
+      expiration: 2026-11-23
       credits: []
       details: $50 statement credit after any purchase within 90 days.
     - spend: 1500
@@ -5022,6 +5805,7 @@
         - amount: 100
           currency: USD
       days: 90
+      expiration: 2026-11-23
       credits: []
       details: Additional $100 statement credit after spending $1,500 within 90 days.
   discontinued: false
@@ -5156,7 +5940,7 @@
   imageUrl: /images/td/double-up.png
   credits: []
   offers:
-    - spend: 1500
+    - spend: 500
       amount:
         - amount: 200
           currency: USD
@@ -5168,6 +5952,7 @@
         - amount: 200
           currency: USD
       days: 90
+      expiration: 2026-08-05
       credits: []
   discontinued: false
 - cardId: 3d777bda73262fa43b11626eb383f9ab
@@ -5210,13 +5995,13 @@
   offers:
     - spend: 6000
       amount:
-        - amount: 60000
+        - amount: 75000
       days: 180
       credits: []
   historicalOffers:
     - spend: 6000
       amount:
-        - amount: 75000
+        - amount: 60000
       days: 180
       credits: []
   discontinued: false
@@ -5236,10 +6021,16 @@
   offers:
     - spend: 1000
       amount:
-        - amount: 30000
+        - amount: 20000
       days: 90
       credits: []
   historicalOffers:
+    - spend: 1000
+      amount:
+        - amount: 30000
+      days: 90
+      expiration: 2026-07-24
+      credits: []
     - spend: 1000
       amount:
         - amount: 20000
@@ -5527,18 +6318,24 @@
   imageUrl: /images/usbank/shopper-cash-rewards.webp
   credits: []
   offers:
+    - spend: 3000
+      amount:
+        - amount: 0
+      days: 90
+      credits: []
+  historicalOffers:
     - spend: 2000
       amount:
         - amount: 250
       days: 120
+      expiration: 2026-06-22
       credits: []
-  historicalOffers:
     - spend: 2000
       amount:
         - amount: 300
       days: 120
       credits: []
-  discontinued: false
+  discontinued: true
 - cardId: e1679e714c2139ed85bd250e229ded16
   name: Smartly
   issuer: US_BANK
@@ -5602,12 +6399,18 @@
   imageUrl: /images/wellsfargo/active-cash.png
   credits: []
   offers:
+    - spend: 1500
+      amount:
+        - amount: 200
+      days: 180
+      credits: []
+  historicalOffers:
     - spend: 500
       amount:
         - amount: 200
       days: 90
+      expiration: 2026-08-24
       credits: []
-  historicalOffers:
     - spend: 2000
       amount:
         - amount: 200
@@ -5760,6 +6563,79 @@
   offers: []
   historicalOffers: []
   discontinued: false
+- cardId: 75e6e6c213312caa9601f6104b9614ff
+  name: Bilt Blue
+  issuer: WELLS_FARGO
+  network: MASTERCARD
+  currency: BILT
+  details: Replaced the discontinued classic Bilt Mastercard as part of the Bilt
+    2.0 lineup (Feb 2026).
+  isBusiness: false
+  annualFee: 0
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 1
+  url: https://www.biltrewards.com/card
+  imageUrl: /images/wellsfargo/bilt.png
+  credits: []
+  offers:
+    - spend: 0.01
+      amount:
+        - amount: 100
+          currency: USD
+      days: 90
+      credits: []
+      details: $100 Bilt Cash on approval, no spend requirement.
+  historicalOffers: []
+  discontinued: false
+- cardId: 86463a275d1fecaf8f2bb7a35878bfea
+  name: Bilt Obsidian
+  issuer: WELLS_FARGO
+  network: MASTERCARD
+  currency: BILT
+  details: Part of the Bilt 2.0 lineup (Feb 2026).
+  isBusiness: false
+  annualFee: 95
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 1
+  url: https://www.biltrewards.com/card
+  imageUrl: /images/wellsfargo/bilt.png
+  credits: []
+  offers:
+    - spend: 0.01
+      amount:
+        - amount: 200
+          currency: USD
+      days: 90
+      credits: []
+      details: $200 Bilt Cash on approval, no spend requirement.
+  historicalOffers: []
+  discontinued: false
+- cardId: 1db4be45e2e494a581a8227ac3eb3a2a
+  name: Bilt Palladium
+  issuer: WELLS_FARGO
+  network: MASTERCARD
+  currency: BILT
+  details: Part of the Bilt 2.0 lineup (Feb 2026).
+  isBusiness: false
+  annualFee: 495
+  isAnnualFeeWaived: false
+  universalCashbackPercent: 1
+  url: https://www.biltrewards.com/card
+  imageUrl: /images/wellsfargo/bilt.png
+  credits: []
+  offers:
+    - spend: 4000
+      amount:
+        - amount: 50000
+      days: 90
+      credits:
+        - description: Bilt Cash on approval
+          value: 300
+          weight: 1
+          currency: USD
+      details: Also includes Bilt Gold status.
+  historicalOffers: []
+  discontinued: false
 - cardId: 546dccf995e97f42d656d069c95efacf
   name: Expedia One Key
   issuer: WELLS_FARGO
@@ -5775,11 +6651,24 @@
   offers:
     - spend: 1000
       amount:
-        - amount: 250
+        - amount: 400
           currency: USD
       days: 90
       credits: []
   historicalOffers:
+    - spend: 1000
+      amount:
+        - amount: 300
+          currency: USD
+      days: 90
+      expiration: 2026-08-17
+      credits: []
+    - spend: 1000
+      amount:
+        - amount: 250
+          currency: USD
+      days: 90
+      credits: []
     - spend: 1000
       amount:
         - amount: 300
@@ -5815,11 +6704,18 @@
   offers:
     - spend: 3000
       amount:
-        - amount: 350
+        - amount: 600
           currency: USD
       days: 90
       credits: []
   historicalOffers:
+    - spend: 3000
+      amount:
+        - amount: 350
+          currency: USD
+      days: 90
+      expiration: 2026-08-17
+      credits: []
     - spend: 3000
       amount:
         - amount: 600
